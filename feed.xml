@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>Lunivence</title>
+<link>https://lunivence.com/</link>
+<description>New games from Lunivence, an independent game studio.</description>
+<language>en</language>
+<atom:link href="https://lunivence.com/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>You made it to 2027</title>
+<link>https://lunivence.github.io/made-it-to-2027/</link>
+<guid isPermaLink="true">https://lunivence.github.io/made-it-to-2027/</guid>
+<pubDate>Fri, 01 Jan 2027 09:00:00 GMT</pubDate>
+<description>Our first release: an Earth Online season recap that shows how many humans you have outlived. Plays in the browser, in 22 languages.</description>
+</item>
+</channel></rss>
